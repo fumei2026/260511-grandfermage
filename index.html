@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[포트폴리오 데모] 비앤씨마켓 그랑퍼마쥬 프로모션 (Swiper.js 커스텀 네비게이션)</title>
+    <title>[포트폴리오 데모] 비앤씨마켓 그랑퍼마쥬 프로모션 (Swiper.js 슬라이더 &amp; 상품 랜딩)</title>
     <!-- 1. Swiper 라이브러리 로드 -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
@@ -97,8 +97,8 @@
 
 <!-- 포트폴리오 상단 안내 바 -->
 <div class="portfolio-demo-bar">
-    <strong>[Portfolio Demo]</strong> 그랑퍼마쥬(Grand Fermage) 프로모션 기획전 (Swiper.js &amp; CSS 가상 요소 버튼 커스텀)<br>
-    <span>* 기본 Swiper 아이콘을 제거하고 CSS ::before 가상 요소로 제작한 원형 화살표 버튼 및 터치 스와이프를 테스트할 수 있습니다.</span>
+    <strong>[Portfolio Demo]</strong> 그랑퍼마쥬(Grand Fermage) 프로모션 기획전 (Swiper.js 커스텀 슬라이더 &amp; 상품 상세 랜딩)<br>
+    <span>* CSS ::before 가상 요소로 제작한 원형 화살표 슬라이더 및 하단 상품별 개별 랜딩 배너(3종)를 테스트할 수 있습니다.</span>
 </div>
 
 <div class="event-wrap">
@@ -106,7 +106,7 @@
     <img src="./grandfermage_1.png" alt="그랑퍼마쥬 기획전 상단 1">
     <img src="./grandfermage_2.png" alt="그랑퍼마쥬 기획전 상단 2">
 
-    <!-- 슬라이드 영역 -->
+    <!-- 슬라이드 영역 (3장) -->
     <div class="slide-section">
         <div class="swiper myEventSwiper">
             <div class="swiper-wrapper">
@@ -119,6 +119,17 @@
             <div class="swiper-button-prev"></div>
         </div>
     </div>
+
+    <!-- 하단 링크 연결 이미지 (4~6) -->
+    <a href="https://www.bncmarket.com/shop/shopdetail.html?branduid=49338" target="_blank" rel="noopener noreferrer">
+        <img src="./grandfermage_4.png" alt="그랑퍼마쥬 기획 상품 1 보러가기">
+    </a>
+    <a href="https://www.bncmarket.com/shop/shopdetail.html?branduid=49483" target="_blank" rel="noopener noreferrer">
+        <img src="./grandfermage_5.png" alt="그랑퍼마쥬 기획 상품 2 보러가기">
+    </a>
+    <a href="https://www.bncmarket.com/shop/shopdetail.html?branduid=49484" target="_blank" rel="noopener noreferrer">
+        <img src="./grandfermage_6.png" alt="그랑퍼마쥬 기획 상품 3 보러가기">
+    </a>
 </div>
 
 <script>
